@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-cqrs-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-cqrs**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-cqrs-sample`
-- Solution: `GHLearning.CQRSSample.sln`
+- GitHub: `gordon-hung/sample-cqrs`
+- Solution: `SampleCQRS.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleCQRS.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.CQRSSample.Application/GHLearning.CQRSSample.Application.csproj` (library/app)
-  - `src/GHLearning.CQRSSample.Core/GHLearning.CQRSSample.Core.csproj` (library/app)
-  - `src/GHLearning.CQRSSample.Infrastructure/GHLearning.CQRSSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.CQRSSample.SharedKernel/GHLearning.CQRSSample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.CQRSSample.WebApi/GHLearning.CQRSSample.WebApi.csproj` (web)
-  - `tests/GHLearning.CQRSSample.ApplicationTests/GHLearning.CQRSSample.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.CQRSSample.InfrastructureTests/GHLearning.CQRSSample.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.CQRSSample.WebApiTests/GHLearning.CQRSSample.WebApiTests.csproj` (tests)
+  - `src/SampleCQRS.Application/SampleCQRS.Application.csproj` (library/app)
+  - `src/SampleCQRS.Core/SampleCQRS.Core.csproj` (library/app)
+  - `src/SampleCQRS.Infrastructure/SampleCQRS.Infrastructure.csproj` (library/app)
+  - `src/SampleCQRS.SharedKernel/SampleCQRS.SharedKernel.csproj` (library/app)
+  - `src/SampleCQRS.WebApi/SampleCQRS.WebApi.csproj` (web)
+  - `tests/SampleCQRS.ApplicationTests/SampleCQRS.ApplicationTests.csproj` (tests)
+  - `tests/SampleCQRS.InfrastructureTests/SampleCQRS.InfrastructureTests.csproj` (tests)
+  - `tests/SampleCQRS.WebApiTests/SampleCQRS.WebApiTests.csproj` (tests)
 
 ## Build and test
 

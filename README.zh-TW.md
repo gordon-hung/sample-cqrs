@@ -1,6 +1,6 @@
-# ghlearning-cqrs-sample
+# sample-cqrs
 
-[![.NET](https://github.com/gordon-hung/ghlearning-cqrs-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-cqrs-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-cqrs-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-cqrs-sample/graph/badge.svg?token=7GU2vKU1sT)](https://codecov.io/gh/gordon-hung/ghlearning-cqrs-sample)
+[![.NET](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-cqrs) [![codecov](https://codecov.io/gh/gordon-hung/sample-cqrs/graph/badge.svg?token=7GU2vKU1sT)](https://codecov.io/gh/gordon-hung/sample-cqrs)
 
 [English](README.md) | **繁體中文**
 
@@ -12,19 +12,19 @@ CQRS **不使用 MediatR** 實作：應用層自行定義 `ICommand` / `IQuery` 
 
 ## 架構層級
 
-**應用層**（`GHLearning.CQRSSample.Application`）
+**應用層**（`SampleCQRS.Application`）
 - Command 與 Query 處理器
 - 業務邏輯與驗證規則
 - 記錄與追蹤 decorator；以依賴注入管理外部服務
 
-**核心層**（`GHLearning.CQRSSample.Core`）
+**核心層**（`SampleCQRS.Core`）
 - `IUserRepository`、`UserInfo`、`UserStatus` 與參數模型
 
-**基礎設施層**（`GHLearning.CQRSSample.Infrastructure`）
+**基礎設施層**（`SampleCQRS.Infrastructure`）
 - 以 Entity Framework Core 搭配 **MongoDB** provider 存取資料（`EasyDbContext`）
 - Repository 實作與 Correlation ID provider
 
-**Web API 層**（`GHLearning.CQRSSample.WebApi`）
+**Web API 層**（`SampleCQRS.WebApi`）
 - RESTful 端點
 - 請求／回應模型轉換與 HTTP 路由
 
@@ -67,7 +67,7 @@ docker run -d --name mongo -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=root -e 
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.CQRSSample.WebApi
+dotnet run --project src/SampleCQRS.WebApi
 ```
 
 ## 架構優勢

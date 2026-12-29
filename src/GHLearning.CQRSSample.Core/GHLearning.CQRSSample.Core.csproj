@@ -1,7 +1,0 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-
-  <ItemGroup>
-    <ProjectReference Include="..\GHLearning.CQRSSample.SharedKernel\GHLearning.CQRSSample.SharedKernel.csproj" />
-  </ItemGroup>
-
-</Project>

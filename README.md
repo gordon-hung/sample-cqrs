@@ -1,6 +1,6 @@
-# ghlearning-cqrs-sample
+# sample-cqrs
 
-[![.NET](https://github.com/gordon-hung/ghlearning-cqrs-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-cqrs-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-cqrs-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-cqrs-sample/graph/badge.svg?token=7GU2vKU1sT)](https://codecov.io/gh/gordon-hung/ghlearning-cqrs-sample)
+[![.NET](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-cqrs) [![codecov](https://codecov.io/gh/gordon-hung/sample-cqrs/graph/badge.svg?token=7GU2vKU1sT)](https://codecov.io/gh/gordon-hung/sample-cqrs)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -12,19 +12,19 @@ CQRS is implemented **without MediatR**: the application layer defines its own `
 
 ## Architecture layers
 
-**Application layer** (`GHLearning.CQRSSample.Application`)
+**Application layer** (`SampleCQRS.Application`)
 - Command and query handlers
 - Business logic and validation rules
 - Logging and tracing decorators; dependency injection for external services
 
-**Core layer** (`GHLearning.CQRSSample.Core`)
+**Core layer** (`SampleCQRS.Core`)
 - `IUserRepository`, `UserInfo`, `UserStatus` and parameter models
 
-**Infrastructure layer** (`GHLearning.CQRSSample.Infrastructure`)
+**Infrastructure layer** (`SampleCQRS.Infrastructure`)
 - Data access with Entity Framework Core and the **MongoDB** provider (`EasyDbContext`)
 - Repository implementation and correlation ID provider
 
-**Web API layer** (`GHLearning.CQRSSample.WebApi`)
+**Web API layer** (`SampleCQRS.WebApi`)
 - RESTful endpoints
 - Request/response model mapping and HTTP routing
 
@@ -67,7 +67,7 @@ docker run -d --name mongo -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=root -e 
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.CQRSSample.WebApi
+dotnet run --project src/SampleCQRS.WebApi
 ```
 
 ## Benefits
