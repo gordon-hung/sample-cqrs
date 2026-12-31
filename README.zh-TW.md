@@ -1,6 +1,6 @@
 # sample-cqrs
 
-[![.NET](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-cqrs) [![codecov](https://codecov.io/gh/gordon-hung/sample-cqrs/graph/badge.svg?token=7GU2vKU1sT)](https://codecov.io/gh/gordon-hung/sample-cqrs)
+[![.NET](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-cqrs/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-cqrs) [![codecov](https://codecov.io/gh/gordon-hung/sample-cqrs/graph/badge.svg?token=7GU2vKU1sT)](https://codecov.io/gh/gordon-hung/sample-cqrs) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-cqrs&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-cqrs)
 
 [English](README.md) | **繁體中文**
 
